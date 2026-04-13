@@ -93,9 +93,7 @@ export default function PenthousePage() {
         <section className="relative flex min-h-[50vh] items-center justify-center px-6 py-24">
           <div className="max-w-2xl text-center">
             <blockquote className="font-serif text-2xl font-light italic leading-relaxed text-foreground/90 md:text-3xl text-balance">
-              {'"'} Just remember ...
-              My life is bitter like coffee, the coffee we used to drink ...
-               my life without you{'"'}
+              {'"'} Just remember... My life was bitter like coffee, until I met you{'"'}
             </blockquote>
             <div className="mt-8 flex items-center justify-center gap-2">
               <Heart className="h-4 w-4 text-primary" fill="currentColor" />
